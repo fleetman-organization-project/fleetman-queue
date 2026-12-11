@@ -1,4 +1,4 @@
-FROM amazoncorretto:17.0.5-al2022-RC-headless
+FROM amazoncorretto:17-al2023-headless
 
 MAINTAINER Richard Chesterwood "richard@inceptiontraining.co.uk"
 
